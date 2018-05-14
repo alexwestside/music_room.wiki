@@ -1,7 +1,8 @@
 /home/comp/PycharmProjects/pdfreader/venv/bin/python /home/comp/PycharmProjects/pdfreader/main.py
 /home/comp/PycharmProjects/pdfreader/venv/lib/python3.6/site-packages/requests/__init__.py:80: RequestsDependencyWarning: urllib3 (1.22) or chardet (2.3.0) doesn't match a supported version!
   RequestsDependencyWarning)
-Music Room
+
+*Music Room
 
 Music, Collaboration and Mobility with Deezer
 
