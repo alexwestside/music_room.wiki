@@ -4,3 +4,5 @@
 
 [PLAGINS](https://developers.deezer.com/musicplugins)
 
+[APP](https://developers.deezer.com/myapps/app/280662)
+
